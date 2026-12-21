@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Shop<span>Hub</span></div>
+    <div class="search-wrap">
+      <input type="text" id="search-input" placeholder="Search products..." />
+    </div>
+    <button id="cart-toggle" class="cart-btn">
+      Cart <span id="cart-badge" class="badge">0</span>
+    </button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="electronics">Electronics</button>
+      <button class="filter-btn" data-category="jewelery">Jewelry</button>
+      <button class="filter-btn" data-category="men's clothing">Men's Clothing</button>
+      <button class="filter-btn" data-category="women's clothing">Women's Clothing</button>
+    </div>
+
+    <div id="status-msg" class="status-msg">Loading products...</div>
+    <section id="product-grid" class="product-grid"></section>
+  </main>
+
+  <!-- Overlay -->
+  <div id="overlay" class="overlay hidden"></div>
+
+  <!-- Slide-out Cart Drawer -->
+  <aside id="cart-drawer" class="cart-drawer">
+    <div class="drawer-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="icon-btn">&times;</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="drawer-footer">
+      <div class="summary-row"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+      <div class="summary-row"><span>Tax (10%)</span><span id="tax">$0.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span id="shipping">$0.00</span></div>
+      <div class="summary-row total"><span>Total</span><span id="total">$0.00</span></div>
+      <button id="checkout-btn" class="checkout-btn" disabled>Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Confirmation Modal -->
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-card">
+      <h2>Order Confirmed!</h2>
+      <p id="order-summary-text">Your simulated order has been placed successfully.</p>
+      <button id="close-modal" class="checkout-btn">Continue Shopping</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
