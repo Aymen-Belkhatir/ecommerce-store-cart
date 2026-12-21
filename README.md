@@ -1,3 +1,13 @@
+## Datheon Full Stack Web Development Internship
+
+- **Task 1 (Personal Portfolio):**
+  - GitHub: https://github.com/Aymen-belkhatir/aymen-belkhatir-portfolio
+  - Live: https://aymen-belkhatir.netlify.app/
+
+- **Task 4 (E-Commerce Store):**
+  - GitHub: https://github.com/Aymen-belkhatir/ecommerce-store-cart
+  - Live: https://ecommerce-store-cart.netlify.app/
+
 # E-Commerce Product Catalog & Interactive Shopping Cart
 
 A modern, responsive e-commerce storefront powered by FakeStoreAPI featuring category filtering, product search, and a persistent slide-out shopping cart drawer with tax and shipping calculations.
