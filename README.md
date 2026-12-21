@@ -2,7 +2,7 @@
 
 A modern, responsive e-commerce storefront powered by FakeStoreAPI featuring category filtering, product search, and a persistent slide-out shopping cart drawer with tax and shipping calculations.
 
-🔗 **Live Demo:** https://aymen-belkhatir.github.io/ecommerce-store-cart/
+🔗 **Live Demo:** https://ecommerce-store-cart.netlify.app/
 
 ## ✨ Features
 - **Live Product Catalog:** Fetches products dynamically from FakeStoreAPI with ratings, prices, and category badges.
